@@ -1,0 +1,26 @@
+<strings>
+    <string id="AppName">FoodWatch</string>
+
+    <string id="MsgSleepyCoffee">Rough night? A coffee or tea now could help.</string>
+    <string id="MsgCheatDayOk">It's your cheat day. Enjoy the meal.</string>
+    <string id="MsgEarnedItBreakfast">Big training load today. Fuel up well.</string>
+    <string id="MsgEarnedItLunch">You've earned a solid lunch today.</string>
+    <string id="MsgEarnedItDinner">Good workout today. Eat up.</string>
+    <string id="MsgMindfulPauseBreakfast">Feeling stressed or bored? Check if you're actually hungry first.</string>
+    <string id="MsgMindfulPauseLunch">Before lunch: are you hungry, or just stressed/bored?</string>
+    <string id="MsgMindfulPauseDinner">Take a breath before dinner. Actually hungry, or just tired?</string>
+    <string id="MsgMindfulDefaultBreakfast">Breakfast time. Eat slowly, no screens if you can.</string>
+    <string id="MsgMindfulDefaultLunch">Lunch time. A few mindful bites before you rush.</string>
+    <string id="MsgMindfulDefaultDinner">Dinner time. Wind down and eat without rushing.</string>
+    <string id="MsgFruitSnack">5pm slump. Grab some fruit instead of reaching for sugar.</string>
+
+    <string id="MenuCheckIn">Check In</string>
+    <string id="MenuEnergyLevel">Energy Level</string>
+    <string id="MenuMoodTag">Mood</string>
+    <string id="MenuConfirmWake">I'm Awake</string>
+
+    <string id="MoodStressed">Stressed</string>
+    <string id="MoodBored">Bored</string>
+    <string id="MoodHungry">Hungry</string>
+    <string id="MoodNone">None</string>
+</strings>
